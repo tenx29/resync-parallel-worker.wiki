@@ -1,0 +1,1 @@
+The documentation for the project can be found on GitHub Pages: https://tenx29.github.io/resync-parallel-worker/
